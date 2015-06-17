@@ -10,12 +10,14 @@
  - Disable the normal shop.
 
 ## Details:
+
 ### Levelling:
   - You get experience in terms of item gold.
   - You can draft items up to X cost during the draft (X a number to balance).
   - You then get X/25 (or maybe smaller steps) per level.
   - You can then 'spend' your experience (level up) to 'buy' items from the pool you drafted.
   - Item slots remain unchanged.
+
 ### Drafting:
   - Draft a base hero? 
     - Maybe costs you out of your base draft pool (reducing 'X' above, better base stats -> cost).
@@ -27,6 +29,7 @@
     - People will get different amounts of items.
     - Rotated like ability draft, with people dropping out when they run out of draft money ('X' above)?
   - Bans?
+
 ### Consumables:
   - A core set of consumables are still purchased from the new shop with gold.
     - Vision would be too inflexible, obs wards should remain buyables.
