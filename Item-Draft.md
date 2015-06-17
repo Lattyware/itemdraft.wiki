@@ -1,4 +1,4 @@
-## Idea:
+## Core Idea:
   - Custom game mode for Dota 2 using the new custom game tools in Reborn.
   - Items are drafted at the start of the game, instead of heros, and skills are bought with gold as the game goes on.
 
