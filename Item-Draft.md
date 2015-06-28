@@ -2,6 +2,8 @@
   - Custom game mode for Dota 2 using the new custom game tools in Reborn.
   - Items are drafted at the start of the game, instead of heros, and skills are bought with gold as the game goes on.
 
+Everything is still up in the air - things may change if they are not viable due to limits of DOTA's modding tools, or because they play badly.
+
 ## Plan:
  - Create custom draft screen where items are drafted in a similar way to ability draft.
  - Create a custom UI for leveling, where players choose items to level.
